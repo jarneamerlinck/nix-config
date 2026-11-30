@@ -20,6 +20,7 @@
 
     ## Services items
     ../features/virtualization/qemu
+    ../features/virtualization/qemu/gns3.nix
     ../features/virtualization/docker
     ../features/services/protonmail_bridge.nix
 
