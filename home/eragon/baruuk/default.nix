@@ -11,20 +11,23 @@
 
     # Apps
     ../features/applications/base
-    ../features/applications/base/discord.nix
-    ../features/applications/base/office.nix
-    ../features/applications/base/media_player.nix
-    ../features/applications/base/image_editing.nix
-    # ../features/applications/base/sweethome.nix
-    # ../features/applications/base/hexecute.nix
-    ../features/applications/base/obsidian.nix
-    ../features/applications/music
+    ../features/applications/media
     ../features/applications/base/proton.nix
     ../features/applications/base/dolphin.nix
+    ## Productivity
+    ../features/applications/productivity/krita.nix
+    ../features/applications/productivity/onlyoffice.nix
+    ../features/applications/productivity/obsidian.nix
+    ../features/applications/productivity/audio_editing.nix
+    ## Socials
+    ../features/applications/socials/discord.nix
+    ## Media
+    ../features/applications/media/haruna.nix
+    ## Cyber
     ../features/applications/cyber/default.nix
     ../features/applications/cyber/analysis
     ../features/applications/cyber/exploration/nmap-desktop.nix
-    ../features/applications/base/excalidraw_desktop_icon.nix
+    ## Games
     ../features/applications/games/prism-launcher.nix
   ];
 
