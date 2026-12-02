@@ -22,7 +22,7 @@ in
     ../features/applications/productivity/obsidian.nix
     ../features/applications/productivity/audio_editing.nix
     ../features/applications/productivity/doc-scanner.nix
-    ../features/applications/productivity/sweethome.nix
+    ../features/applications/productivity/librecad.nix
     ## Socials
     ../features/applications/socials/discord.nix
     ## Media
