@@ -1,9 +1,13 @@
 {
-  pkgs,
   config,
   lib,
   ...
 }:
+let
+
+  version = "1.20.1"; # imgupdate https://github.com/fosrl/newt/releases
+in
+
 {
 
   sops.secrets."newt/env" = {
@@ -12,7 +16,7 @@
 
   # Containers
   virtualisation.oci-containers.containers."newt" = {
-    image = "fosrl/newt:latest";
+    image = "fosrl/newt:${version}";
     environmentFiles = [ config.sops.secrets."newt/env".path ];
     log-driver = "journald";
     extraOptions = [
