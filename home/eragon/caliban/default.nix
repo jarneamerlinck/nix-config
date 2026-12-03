@@ -32,6 +32,7 @@ in
     ../features/applications/cyber/default.nix
     ../features/applications/cyber/analysis
     ../features/applications/cyber/exploration/nmap-desktop.nix
+    ../features/applications/cyber/exploration/winbox.nix
     ## Games
     ../features/applications/games/prism-launcher.nix
   ];
