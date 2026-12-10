@@ -5,7 +5,7 @@
   ...
 }:
 let
-  version = "0.64.2"; # imgupdate https://github.com/navidrome/navidrome/releases
+  version = "0.65.0"; # imgupdate https://github.com/navidrome/navidrome/releases
   url = "music.ko0.net";
   url_lastfm = "lastfm.ko0.net";
 in
