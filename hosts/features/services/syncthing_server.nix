@@ -59,4 +59,21 @@
       };
     };
   };
+  systemd.services.syncthing = {
+    environment = {
+      GOMEMLIMIT = "400MiB"; # Keep slightly below MemoryMax
+      GOMAXPROCS = "2"; # Limit Go scheduler OS threads
+    };
+
+    serviceConfig = {
+      # Memory limits
+      MemoryHigh = "450M"; # Throttles/reclaims memory aggressively above this
+      MemoryMax = "512M"; # Hard limit (OOM-kills if exceeded)
+
+      # CPU limits
+      CPUQuota = "50%"; # 50% of one CPU core (use "200%" for 2 full cores)
+      Nice = 19; # Lowest CPU scheduling priority
+      IOSchedulingClass = "idle"; # Only use disk I/O when system is idle
+    };
+  };
 }
