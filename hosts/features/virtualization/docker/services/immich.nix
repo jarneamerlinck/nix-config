@@ -7,7 +7,7 @@
 let
   url = "photos.ko0.net";
 
-  version = "v3.4.2"; # imgupdate https://github.com/immich-app/immich/releases/
+  version = "v4.0.0"; # imgupdate https://github.com/immich-app/immich/releases/
   upload_dir = "/data/docker/immich/data";
   db_dir = "/data/docker/immich/postgress";
 
@@ -52,7 +52,10 @@ in
       "DB_DATA_LOCATION" = "${db_dir}";
       "IMMICH_TELEMETRY_INCLUDE" = "all";
     };
-    volumes = [ "${upload_dir}:/data" ];
+    volumes = [
+      "${upload_dir}:/data"
+      "/data/docker/immich_cache:/cache"
+    ];
     labels = {
       "traefik.docker.network" = "frontend";
       "traefik.enable" = "true";
@@ -90,7 +93,7 @@ in
   };
 
   virtualisation.oci-containers.containers."immich_postgres" = {
-    image = "ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:41eacbe83eca995561fe43814fd4891e16e39632806253848efaf04d3c8a8b84";
+    image = "ghcr.io/immich-app/postgres:19-vectorchord1.5.0";
     environmentFiles = [ "/run/secrets-for-users/immich/db.env" ];
     volumes = [
       "${db_dir}:/var/lib/postgresql/data:rw"
