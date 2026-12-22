@@ -53,6 +53,7 @@
     ../features/virtualization/docker/services/openwebui.nix
     ../features/virtualization/docker/services/immich.nix
     ../features/virtualization/docker/services/forgejo.nix
+    ../features/virtualization/docker/services/project.nix
 
     # smart tools
     ../features/virtualization/docker/services/search.nix
