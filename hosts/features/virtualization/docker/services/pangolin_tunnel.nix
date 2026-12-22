@@ -5,7 +5,7 @@
 }:
 let
 
-  version = "1.20.1"; # imgupdate https://github.com/fosrl/newt/releases
+  version = "1.22.2"; # imgupdate https://github.com/fosrl/newt/releases
 in
 
 {

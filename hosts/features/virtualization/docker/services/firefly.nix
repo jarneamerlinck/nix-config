@@ -5,7 +5,7 @@
   ...
 }:
 let
-  version = "6.7.9"; # imgupdate https://github.com/firefly-iii/firefly-iii/releases/
+  version = "6.7.23"; # imgupdate https://github.com/firefly-iii/firefly-iii/releases/
   url = "budget.ko0.net";
 in
 {

@@ -5,12 +5,14 @@
   ...
 }:
 let
-  version = "v1.0.58"; # imgupdate https://github.com/Finsys/dockhand/releases
+  version = "v1.0.62"; # imgupdate https://github.com/Finsys/dockhand/releases
+  url = "operations.ko0.net";
 in
 
 {
   imports = [ ./monitoring_network.nix ];
 
+  networkAliases = [ url ];
   # Containers
   virtualisation.oci-containers.containers."dockhand" = {
     image = "docker.io/fnsys/dockhand:${version}";
@@ -22,7 +24,7 @@ in
       "traefik.docker.network" = "frontend";
       "traefik.enable" = "true";
       "traefik.http.routers.dockhand-rtr.entrypoints" = "https";
-      "traefik.http.routers.dockhand-rtr.rule" = "Host(`operations.ko0.net`)";
+      "traefik.http.routers.dockhand-rtr.rule" = "Host(`${url}`)";
       "traefik.http.routers.dockhand-rtr.service" = "dockhand-svc";
       "traefik.http.routers.dockhand-rtr.tls" = "true";
       "traefik.http.routers.dockhand-rtr.tls.certresolver" = "cloudflare";
