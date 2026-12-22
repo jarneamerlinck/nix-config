@@ -12,13 +12,6 @@ in
 {
   networkAliases = [ url ];
 
-  # Runtime
-  virtualisation.docker = {
-    enable = true;
-    autoPrune.enable = true;
-  };
-  virtualisation.oci-containers.backend = "docker";
-
   # Containers
   virtualisation.oci-containers.containers."forgejo" = {
     image = "codeberg.org/forgejo/forgejo:${version}";

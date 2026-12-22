@@ -4,7 +4,7 @@
   ...
 }:
 let
-  version = "v26.13.3"; # imgupdate https://hub.docker.com/r/b4bz/homer
+  version = "v26.12.3"; # imgupdate https://hub.docker.com/r/b4bz/homer
   url = "beta.ko0.net";
   extractSubdomain =
     url:
@@ -56,12 +56,6 @@ let
 in
 
 {
-  # Runtime
-  virtualisation.docker = {
-    enable = true;
-    autoPrune.enable = true;
-  };
-  virtualisation.oci-containers.backend = "docker";
 
   # Containers
   virtualisation.oci-containers.containers."homer" = {
