@@ -5,7 +5,7 @@
   ...
 }:
 let
-  version = "2.7.<F18>"; # imgupdate https://hub.docker.com/r/vabene1111/recipes
+  version = "2.7.11"; # imgupdate https://hub.docker.com/r/vabene1111/recipes
 in
 {
   sops.secrets."recipes/env" = {
