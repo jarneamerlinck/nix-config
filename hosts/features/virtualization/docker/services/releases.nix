@@ -5,7 +5,7 @@
 }:
 
 let
-  version = "0.39.0"; # imgupdate https://github.com/release-argus/Argus/releases
+  version = "0.43.7"; # imgupdate https://github.com/release-argus/Argus/releases
   gid = 100;
   uid = 1442;
   git_branch = "stable";

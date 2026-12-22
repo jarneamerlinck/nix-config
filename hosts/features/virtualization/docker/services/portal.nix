@@ -4,7 +4,7 @@
   ...
 }:
 let
-  version = "v26.11.4"; # imgupdate https://hub.docker.com/r/b4bz/homer
+  version = "v26.13.3"; # imgupdate https://hub.docker.com/r/b4bz/homer
   url = "beta.ko0.net";
   extractSubdomain =
     url:

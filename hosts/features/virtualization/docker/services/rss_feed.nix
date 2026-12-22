@@ -1,7 +1,7 @@
 # Auto-generated using compose2nix v0.2.3-pre.
 { pkgs, lib, ... }:
 let
-  version = "1.30.4"; # imgupdate https://github.com/FreshRSS/FreshRSS/releases
+  version = "1.31.0"; # imgupdate https://github.com/FreshRSS/FreshRSS/releases
   url = "rss.ko0.net";
 in
 {

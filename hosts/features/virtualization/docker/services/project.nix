@@ -6,8 +6,7 @@
 }:
 
 let
-  port = "3456";
-  version = "2.9.1";
+  version = "2.9.1"; # imgupdate https://github.com/go-vikunja/vikunja/releases
   url = "project.ko0.net";
 in
 {
