@@ -22,6 +22,7 @@
     ./monitoring.nix
     ./networking.nix
     ./kernel.nix
+    ./dns_defaults.nix
 
   ]
   ++ (builtins.attrValues outputs.nixosModules);
