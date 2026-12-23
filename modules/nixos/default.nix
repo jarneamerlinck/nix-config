@@ -4,4 +4,5 @@
   # List your module files here
   # my-module = import ./my-module.nix;
   reverse-proxy = import ./reverse-proxy.nix;
+  dns = import ./dns.nix;
 }

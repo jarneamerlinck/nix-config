@@ -56,7 +56,7 @@
             type = "wifi";
           };
           ipv4 = {
-            dns = "1.1.1.1";
+            dns = builtins.concatStringsSep "," config.networkDNS;
             method = "auto";
           };
           wifi = {

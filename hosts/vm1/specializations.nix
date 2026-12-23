@@ -56,7 +56,7 @@
         networking = {
           hostName = "vm1";
           useDHCP = true;
-          nameservers = [ "1.1.1.1" ];
+          nameservers = config.networkDNS;
         };
 
         system.stateVersion = "26.05";
