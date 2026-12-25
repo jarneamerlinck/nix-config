@@ -28,7 +28,7 @@
     ../features/applications/games/prism-launcher.nix
   ];
 
-  stylix.image = "${pkgs.wallpapers.star-trails-5k-i0-16-10}";
+  stylix.image = "${pkgs.wallpapers.cyberpunk-city-16-10}";
   home.pointerCursor.enable = true;
   stylix.cursor = {
     package = pkgs.bibata-cursors;
