@@ -33,6 +33,7 @@
     # ../features/services/unattended-upgrades.nix
     ../features/services/syncthing_server.nix
     # ../features/services/forgejo-runner.nix
+    ../features/services/pangolin_tunnel.nix
 
     ../features/virtualization/incus
     ../features/virtualization/docker
