@@ -80,7 +80,7 @@
   };
   programs.eza = {
     enable = true;
-    enableZshIntegration = true;
+    enableZshIntegration = false; # Disable alias overwrites
   };
 
   programs.fzf = {
@@ -99,7 +99,7 @@
     fssh = "tv ssh-hosts";
     hms = "fzf-hm-specialisation";
     l = "eza -l";
-    ll = "eza -ahl";
+    ll = lib.mkForce "eza -lag --git";
   };
 
 }
